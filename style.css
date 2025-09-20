@@ -1,0 +1,1566 @@
+ 
+body{
+    background-color: #FFFFFF;
+    padding: 0%;
+    margin: 0%;
+    overflow-x: hidden;
+    min-width: 100vh;
+
+     
+}
+.topnav {
+   overflow: hidden;
+   background-color: #FFFFFF;
+   box-shadow: 12px -30px 40px;
+  height: 75px;
+ }
+ 
+ .topnav a {
+   float: left;
+   display: block;
+   text-align: center;
+   padding: 14px 16px;
+   text-decoration: none;
+   font-family: "Raleway", Helvetica, Arial, sans-serif;
+   color: #333333d6;
+   font-size: 13px;
+   font-weight: 600;
+   letter-spacing: 1px;
+    
+ }
+ 
+ .active {
+   background-color: #FFFFFF;
+   color: white;
+ }
+ 
+ .topnav .icon {
+   display: none;
+   margin-top: 20px;
+ }
+ .navcontent1{
+   margin-top: 12px;
+ }
+ .navcontent0{
+   margin-top: 12px;
+   margin-left: 300px;
+ }
+  .paracontent{
+    text-align: center;
+    letter-spacing: 0.1cap;
+  }
+  .para{
+   margin-top: 12px;
+   margin-bottom: 70px;
+   margin-left: 90px;
+ }
+ /* .logo{ 
+   margin-left: 100%;
+    margin-bottom:50px;
+ } */
+ a:hover{
+   color: cyan;
+ }
+  
+ 
+  
+ 
+
+.nav2image{
+    width: 100%;
+    height: 600px;
+     background-image: url("image/business1.jpg");
+     background-size: cover;
+     background-position: center;
+     text-align: center;
+     align-content: center;
+     filter: brightness(0.8);
+     left: 0%; 
+     
+}
+
+.nav2image h2{
+    color: #FFF;
+    font-size: 75px;
+    letter-spacing: 2px;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, .15);
+    font-weight: 700;
+    text-transform: uppercase;
+    font-family: "Raleway", Helvetica, Arial, sans-serif;
+    filter: brightness(1.9);
+     
+}
+ 
+.nav2image p{
+    font-size: 22px;
+    font-family: Open Sans,Helvetica,Arial,sans-serif;
+    font-style: italic;
+    letter-spacing: .4px;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, .15);
+    color: #FFF;
+    text-align: center;
+}
+.nav2image h1{
+    padding-bottom: 12px;
+}
+ .nav2image h4{
+left: 37%;
+position: absolute;
+margin-top: 30px;
+background-color: #03C4EB;
+color: #FFFFFF;
+padding: 12px 24px;
+font-family: Open Sans,Helvetica,Arial,sans-serif;
+font-size: 17px;
+border-radius: 3px;
+ }
+ .nav2image a{
+    left: 50%;
+    position: absolute;
+    margin-top: 30px;
+    border: 1px solid white;
+    color: #FFFFFF;
+    padding: 12px 24px;
+    font-size: 17px;
+    font-family: Open Sans,Helvetica,Arial,sans-serif;
+    border-radius: 3px;
+}
+.future{
+    background-color:#F8F9F9;
+    height: 550px;
+    width: 100%;
+    position: absolute;
+}
+.future h2{
+    text-align: center;
+    margin-top: 123px;
+    font-family: Raleway,Helvetica,Arial,sans-serif;
+    letter-spacing: 2px;
+    color: #333333;
+    position: relative;
+    font-size: 40px;
+
+}
+.future h2::before{
+    content: "WHY CHOOSE US";
+    color: #aaa;
+    font-size: 12px;
+    position: absolute;
+    padding-bottom: 20px;
+    margin-top: 200px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    bottom: 40px;
+    left: 45.5%;
+
+}
+
+.divmycontent{
+    display: flex;
+    margin-left: 7%;
+    margin-top: 70px;
+}
+.div1{
+    height: 225px;
+    width: 285px;
+    text-align: center;
+    padding-top: 12px;
+    margin-left: 30px;
+}
+.image1{
+    background-color: #03C4EB;
+    border-radius: 50%;
+    height: 112px;
+    width:112px;
+    text-align: center;
+     margin-left: 80px;
+}
+.image1:hover{
+    background-color: #333333;
+    transition: all ease 0.5s;
+         
+}
+.div1 h4{
+    font-family: "Raleway", Helvetica, Arial, sans-serif;
+    font-weight: 600;
+    margin-bottom: 15px;
+    margin-top: 0;
+    color: #333;
+    margin-top: 20px;
+}
+.div1 p{
+    font-size: 14px;
+    color: #777777;
+    font-family: Open Sans,Helvetica,Arial,sans-serif;
+}
+#lapi{
+    color:rgb(252, 251, 251);
+     font-size: 60px;
+     margin-top: 25px;
+
+}
+/* About us *//* About us *//* About us *//* About us *//* About us */
+.main{
+    height: 600px;
+    width:100%;
+    left: 40%;
+    margin-top: 180px;
+      
+      
+}
+.main h3{
+    text-align: center;
+     text-transform: uppercase;
+    font-family: Raleway,Helvetica,Arial,sans-serif;
+    letter-spacing: 2px;
+    color: #333333;
+    position: relative;
+    font-size: 30px;
+
+}
+.main h3::before{
+    content: "WE ARE A CREATIVE DESIGNER";
+    color: #aaa;
+    font-size: 12px;
+    position: absolute;
+    padding-bottom: 20px;
+    margin-top: 200px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    bottom: 30px;
+    left: 42%;
+
+}
+ 
+
+ 
+.main .paraabout{
+    color: #777777;
+    font-family: Open Sans,Helvetica,Arial,sans-serif;
+    font-size: 20px;
+    margin-top: 40px;
+    text-align: center;
+    letter-spacing: 1px;
+    line-height: 40px;
+     
+     
+}
+.page2{
+    display:inline-flex;
+    min-height:1px ;
+    text-align: center;
+    padding-top: 23px;
+    
+}
+ .content1{
+    height: 300px;
+    width: 500px;
+    margin-left: 200px;
+     
+     
+ }
+ .image17{
+    margin-left: 5px;
+    height:311px;
+     width: 550px;
+ }
+ .image{
+   margin-right: 10px;
+ }
+ 
+ .content1 p{
+    font-size: 16px;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    text-align: justify;
+    width: 480px;
+    margin-top: 0%;
+    line-height:21px;
+    color:#333333;
+    letter-spacing: 0.2px;
+ }
+ /* our servises style in css */
+  
+ .container{
+    padding-top: 20px;  
+    height: 2030px;
+    background-color: #F8F9F9;
+    position: relative;
+    width: 100%;
+     
+      
+     
+     
+}
+ .service22{
+    position: relative;
+    text-transform: uppercase;
+    font-family: "Raleway", Helvetica, Arial, sans-serif;
+    color: #333333;
+    clear: both;
+    letter-spacing: 2px;
+    font-size: 30px;
+    line-height: 1.1;
+    font-weight: 750;
+    margin-top: 90px;
+    left: 43%;
+}
+.service22::before{
+    content: "WHAT WE DO";
+    position: absolute;
+    bottom: 40px;
+    color: #AAAAAA;
+    left:4%;
+    font-size: 14px;
+    letter-spacing: 2px;
+    font-family: "Raleway", Helvetica, Arial, sans-serif;
+    bottom:60px ;
+}
+.service33 p{
+    font-size: 1.25rem;
+    padding-top:20px ;
+    padding-bottom:20px ;
+    color: #777777;
+    font-family: "Open Sans", Helvetica, Arial, sans-serif;
+    position: relative;
+    left: 44%;
+}
+ .servimainbox{
+    display: flex;
+    left: 10%;
+    position: absolute;
+    gap: 200px;
+ }
+ .ser1{
+    background-color: #eb5403;
+    height: 100px;
+    width: 500px;
+    text-align: left;
+ }
+  
+ .servicecontener{
+    display: flex;
+    gap: 20px;
+ }
+ .mainservice{
+    height: 120px;
+    width: 480px;
+    background-color:#FFFFFF;
+    display:flex;
+    left: 18%;
+    position: relative;
+    padding-right: 30px;
+    padding-left:30px;
+    margin-top: 12px;
+    text-align: justify;
+    padding-bottom: 20px;
+     
+}
+.mainservice:hover{
+    
+    filter: drop-shadow( 2px 2px 4px  );
+transition: all ease 0.3s;
+    
+}
+.main2:hover{
+    
+    filter: drop-shadow( 2px 2px 4px  );
+    transition: all ease 0.3s;
+        
+    }
+ /* .imagecont{
+    height: 100px;
+    width: 100px;
+    margin-top: 20px;
+    position: absolute;
+ } */
+   
+ .content h1{
+    color:#414141;
+    font-family: Raleway,Helvetica,Arial,sans-serif;
+    font-size: 1.0625rem;
+    margin-left: 2px;
+    margin-top: 40px;
+ }
+ .content h5{ 
+    margin-bottom: 20%;
+    margin: 0px;
+     font-weight: 400;
+    font-size: 14px;
+    color: #777777;
+    font-family: "Open Sans", Helvetica, Arial, sans-serif;
+    margin-left: 0px;
+  }
+ .webheading{
+    color:#414141;
+    font-family: Raleway,Helvetica,Arial,sans-serif;
+    font-size: 1.0625rem;
+    margin-left: 45px;
+    margin-top: 40px;
+ }
+ .subheading{ 
+    margin-bottom: 20%;
+    margin: 0px;
+    font-size: 14px;
+    color: #777777;
+    font-family: "Open Sans", Helvetica, Arial, sans-serif;
+    margin-left: 50px;
+     
+    
+  }
+   
+  .service1{
+    height: 10px;
+    width: 130px;
+    position: relative;
+    border-radius: 50%;
+      
+ }
+ /* our first service give style to our service content */
+ .service2{
+    height: 100px;
+    width: 120px;
+    position: relative;
+    border-radius: 50%;
+        
+ }
+ /* our first service give style to our service content */
+ .service3{
+    height: 100px;
+    width: 120px;
+    position: relative;
+    border-radius: 50%;  
+
+       
+ }
+ /* our first service give style to our service content */
+ .service4{
+    height: 100px;
+    width: 120px;
+    position: relative;
+    border-radius: 50%; 
+     
+ }
+ /* our first service give style to our service content */
+ .service5{
+    height: 100px;
+    width: 120px;
+    position: relative;
+    border-radius: 50%;
+        
+ }
+ /* our first service give style to our service content */
+ .service6{
+    height: 100px;
+    width: 120px;
+    position: relative;
+    left: 0; 
+     
+ }
+ /* our first service give style to our service content */
+ .service7{
+    height: 100px;
+    width: 120px;
+    position: relative;
+    border-radius: 50%; 
+       
+ }
+ /* our first service give style to our service content */
+ .service8{
+    height: 100px;
+    width: 130px;
+    margin-top: 10px;
+    border-radius: 50%; 
+    position: relative;
+    margin-left: 20px;
+
+       
+ }
+ .mainservice2{
+    height: 150px;
+    width: 450px;
+    background-color:#FFFFFF;
+    display: inline-flex; 
+    left: 20%;
+    
+    position: relative;
+     
+    margin-top: 12px;
+ }
+  .image2{
+    width: 110px;
+    height: 10px;
+    margin-left: 0;
+
+ }
+ .viedo{
+    height: 500px;
+    width:100%;
+    background-image: url("https://scx2.b-cdn.net/gfx/news/hires/2018/rockconcert.jpg");
+    margin-top: 34px;
+    background-size: cover;
+    background-position:center;
+    text-align: center;
+    align-content: center;
+    opacity: 1.0;
+    filter: brightness(70%);
+    
+ }
+ .viedo:hover{
+   background-color: #03C4EB;
+
+ }
+ .fa-play{
+    color:white;
+    font-size: 25px;
+    border: 5px solid white;
+    padding-left: 15px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    border-radius: 50%;
+    height: auto;
+    width: auto;
+ }
+ .fa-play:hover{
+     
+    border-radius: 50%;
+    color: #333333;
+     background-color: #FFFFFF;
+ }
+ .viedo p{
+    color: #FFFFFF;
+    position: absolute;
+    margin-top: 40px;
+    left: 30%;
+    font-size: 40px;
+    font-family: Raleway,Helvetica,Arial,sans-serif;
+     
+ }
+ .gallary p{
+    text-align: center;
+    color: #777777;
+    font-size: 20px;
+    font-family: "Open Sans", Helvetica, Arial, sans-serif;
+ }
+ .galaryimage{
+    display: flex;
+    gap: 2px;
+    margin-top: 70px;
+ }
+ .galaryimage2{
+    display: flex;
+    gap: 2px;
+     margin-top: 2px;
+ }
+ .imagege1{
+     background-image: url("https://demos.famethemes.com/onepress/wp-content/uploads/sites/17/2016/10/pexels-photo-171292-1024x682.jpeg");
+    height: 100%;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    transition: transform ease 0.7s;
+    
+ }
+ .imagege2{
+    background-image: url("https://demos.famethemes.com/onepress/wp-content/uploads/sites/17/2016/02/blog1-1024x680.jpg");
+    height: 170.75px;
+    width: 290.88px;
+    background-size: cover;
+    background-position: center;
+    transition: transform ease 0.7s;
+    
+ }
+ .imagege3{
+     background-image: url("https://demos.famethemes.com/onepress/wp-content/uploads/sites/17/2016/02/blog4-1024x682.jpg");
+    height: 170.75px;
+    width: 290.88px;
+    background-size: cover;
+    background-position: center;
+    transition: transform ease 0.7s;
+    
+ }
+ .imagege4{
+     background-image: url("https://www.easyfinance4u.com/wp-content/uploads/2021/01/Employee-Retention-Rate.jpg");
+    height: 170.75px;
+    width: 290.88px;
+    background-size: cover;
+    background-position: center;
+    transition: transform ease 0.7s;
+    
+ }
+ .imagege5{
+     background-image: url("https://demos.famethemes.com/onepress/wp-content/uploads/sites/17/2016/02/business1-1024x683.jpg");
+    height: 170.75px;
+    width: 290.88px;
+    background-size: cover;
+    background-position: center;
+    transition: transform ease 0.7s;
+    
+ }
+ .imagege6{
+ background-image: url("https://demos.famethemes.com/onepress/wp-content/uploads/sites/17/2016/10/pexels-photo-66463-1024x682.jpeg");
+ height: 170.75px;
+ width: 290.88px;
+ background-size: cover;
+ background-position: center;
+ transition: transform ease 0.7s;
+ 
+}
+.imagege7{
+    background-image: url("https://demos.famethemes.com/onepress/wp-content/uploads/sites/17/2016/10/pexels-photo-186077-1024x698.jpeg");
+    height: 170.75px;
+    width: 290.88px;
+    background-size: cover;
+    background-position: center;
+    transition: transform ease 0.7s;
+    
+   }
+   .imagege8{
+    background-image: url("https://www.productiveblogging.com/wp-content/uploads/2018/07/analyst-analytics-blur-106344-1024x684.jpg");
+    height: 170.75px;
+    width: 290.88px;
+    background-size: cover;
+    background-position: center;
+    transition: transform ease 0.7s;
+    
+   }
+   .imagege9{
+    background-image: url("https://demos.famethemes.com/onepress/wp-content/uploads/sites/17/2016/02/hero4-1024x681.jpg");
+    height: 170.75px;
+    width: 290.88px;
+    background-size: cover;
+    background-position: center;
+    transition: transform ease 0.7s;
+    
+   }
+   .imagege10{
+    background-image: url("https://demos.famethemes.com/onepress/wp-content/uploads/sites/17/2016/10/macbook-laptop-ipad-apple-38519-1024x680.jpeg");
+    height: 170.75px;
+    width: 290.88px;
+    background-size: cover;
+    background-position: center;
+    transition: transform ease 0.7s;
+    
+   }
+   
+
+   /* counter code of html in counter reader */
+
+   *{
+    box-sizing: border-box;
+  }
+ /* Float four columns side by side */
+
+ .column {
+  float: left;
+  width: 25%;
+  padding: 0 5px;
+}
+
+.row {
+  position: relative;
+  margin-top: 200px;
+  padding-bottom: 200px;
+  }
+
+
+/* Clear floats after the columns */
+ 
+.row::before {
+  content: "SOME FUN FACTS ABOUT OUR AGENCY?";
+  display: flex;
+  clear: both;
+  position: relative;
+  left: 40%;
+  bottom: 40px;
+  color: #ABABAB;
+  font-family: Raleway,Helvetica,Arial,sans-serif;
+  font-weight: 600;
+  letter-spacing: 2px;
+  font-size: 14px;
+  word-wrap: break-word;
+   
+}
+
+/* Responsive columns */
+@media screen and (max-width: 600px) {
+  .column {
+    width: 100%;
+    display: inline;
+    margin-bottom: 10px;
+  }
+}
+
+/* Style the counter cards */
+.card {
+   
+  padding: 16px;
+  text-align: center;
+   
+  color:rgb(87, 140, 41);
+}
+ 
+
+.fa {font-size:50px;}
+
+.num{
+  font-size: 50px;
+  color: aqua;
+}
+.contertext{
+  color: #777777;
+  font-size: 18px;
+  font-family: "Open Sans", Helvetica, Arial, sans-serif;
+}
+.zoom{
+    height: 170.75px;
+    width: 290.88px;
+    overflow: hidden;
+}
+.imagege1:hover,.imagege2:hover,.imagege3:hover,
+.imagege4:hover,.imagege5:hover,.imagege6:hover
+,.imagege7:hover,.imagege8:hover,.imagege9:hover,
+.imagege10:hover
+ { transform: scale(1.5); }
+
+ .ourteam{
+    width: 99%;
+    height: 540px;
+     background-color: #F8F9F9;
+    margin-top: 123px;  
+ }
+ .ourteam h2{
+    margin-top: 123px;
+    padding-top: 123px;
+    font-size: 40px;
+ }
+ .teamimage{
+    display: flex;
+    height: 170px;
+    width: 99%;
+    justify-content: center;
+    gap: 2px;
+ }
+ .teamimage2{
+    display: flex;   
+ }
+ .teamcontent1{
+    margin-left:25%;
+    font-size: 15px;
+    font-family: Raleway,Helvetica,Arial,sans-serif;
+    color: #333333;
+    letter-spacing: 2px;
+    position: relative;
+ }
+ .teamcontent1::after{content: "";
+   height: 1px;
+   width: 40%;
+   left: 13%;
+   background-color: #03C4EB;
+   position: absolute;
+
+ }
+ .teamcontent2::after{content: "";
+   height: 1px;
+   width: 40%;
+   left: 15%;
+   background-color: #03C4EB;
+   position: absolute;
+
+ }
+ .teamcontent3::after{content: "";
+   height: 1px;
+   width: 40%;
+   left: 12%;
+   background-color: #03C4EB;
+   position: absolute;
+
+ }
+ .teamcontent4::after{
+    content: "";
+    height: 1px;
+    width: 45%;
+    left: 10%;
+    background-color: #03C4EB;
+    position: absolute;
+ }
+ .teamcontent2{
+    margin-left:20%;
+    font-size: 15px;
+    font-family: Raleway,Helvetica,Arial,sans-serif;
+    color: #333333;
+    letter-spacing: 2px;
+    position: relative;
+ }
+ 
+ .teamcontent3{
+    margin-left:34%;
+    font-size: 15px;
+    font-family: Raleway,Helvetica,Arial,sans-serif;
+    color: #333333;
+    letter-spacing: 2px;
+    position: relative;
+ }
+ .teamcontent4{
+    margin-left:35%;
+    font-size: 15px;
+    font-family: Raleway,Helvetica,Arial,sans-serif;
+    color: #333333;
+    letter-spacing: 2px;
+    position: relative;
+ }
+ .span4{
+   font-size: 12px; right:12px; margin-top: 20px; position:relative;
+   top: 10px;
+ }
+ .span1{
+   font-size: 12px; left: 5px; margin-top: 20px; position:relative;
+   top: 10px;
+ }
+ .span2{
+   font-size: 12px; left: 18px; margin-top: 20px; position:relative;
+   top: 10px;
+ }.span3{
+   font-size: 9px; right: 30px; margin-top: 0px; position:relative;
+   top: 10px;
+ }
+  
+ .team1{
+    height: 172px;
+    width: 276px;
+     /* background-image: url("https://demos.famethemes.com/onepress/wp-content/uploads/sites/17/2016/02/team5-480x300.jpg"); */
+    background-position: center;
+    background-size: cover;
+ }
+ .team2{
+    height: 172px;
+    width: 276px;
+     /* background-image: url("https://demos.famethemes.com/onepress/wp-content/uploads/sites/17/2016/02/team3-480x300.jpg"); */
+    background-position: center;
+    background-size: cover;
+ }
+ .team3{
+    height: 172px;
+    width: 276px;
+     /* background-image: url("https://demos.famethemes.com/onepress/wp-content/uploads/sites/17/2016/02/team2-480x300.jpg");
+    background-position: center; */
+    background-size: cover;
+ }
+ .team4{
+    height: 172px;
+    width: 276px;
+     /* background-image: url("https://demos.famethemes.com/onepress/wp-content/uploads/sites/17/2016/02/team6-480x300.jpg");
+    background-position: center; */
+    background-size: cover;
+ }
+ .team1:hover,.team2:hover,.team3:hover,.team4:hover{
+ opacity: 0.7;
+ transition: all ease 0.2s;
+ }
+ /* News content  *//* News content  *//* News content  *//* News content  */
+ .newscontenair h2{
+   text-align: center;
+    margin-top: 123px;
+    font-family: Raleway,Helvetica,Arial,sans-serif;
+    letter-spacing: 2px;
+    color: #333333;
+    position: relative;
+    font-size: 40px;
+
+ }
+ .newscontenair h2::before{
+   content: "SOME NEWS ABOUT OUR AGENCY";
+    color: #aaa;
+    font-size: 12px;
+    position: absolute;
+    padding-bottom: 20px;
+    margin-top: 200px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    bottom: 40px;
+    left: 41.5%;
+ }
+ .Newscontent{
+   height: 600px;
+   
+   
+ }
+ .news1{
+   border-top: 2px solid #F3F3F3;
+   height:200px;
+   width: 1000px;
+   left: 200px;
+   position: relative;
+   display:flex;
+    
+    
+    
+ }
+ .news1content{
+   height: 150px;
+   width: 700px;
+   display: inline;
+   margin-left: 20px;
+   margin-top: 25px;
+ }
+ .news1content a{
+   color: #03C4EB;
+   font-family: Arial, Helvetica, sans-serif;
+   margin: 0px 0px 10px;
+   font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+   
+ }
+ .news1content a:hover{
+   color: #847777;
+   cursor: pointer;
+   text-decoration: underline;
+ }
+
+ .news1content p{
+   font-size: 22px;
+   color: #333333;
+   font-family: "Open Sans", Helvetica, Arial, sans-serif;
+ }
+ .news1content p:hover{
+   color: #777777;
+ }
+ .news1content .pnews{
+   font-size: 14px;
+   color: #777777;
+   font-family: "Open Sans", Helvetica, Arial, sans-serif;
+
+ }
+ .news2{
+   border-top: 2px solid #F3F3F3;
+   border-bottom: 2px solid #F3F3F3;
+   height:200px;
+   width: 1000px;
+   left: 200px;
+   position: relative;
+   display:flex;
+ }
+  .blog{
+   text-align: center;
+    margin-top: 60px;
+  }
+  .blog a{
+   background-color: transparent;
+   color: #03C4EB;
+   font-size: 13px;
+   font-family: "Open Sans", Helvetica, Arial, sans-serif;
+   border: 1px solid #03c4eb;
+   padding: .5rem 1rem;
+   font-weight: 600;
+   border-radius: 2px;
+  }
+  .blog a:hover{
+   background-color: #03C4EB;
+   color: #F3F3F3;
+   transition: all ease 0.3s;
+   cursor: pointer;
+  }
+  /* get in touch page style *//* get in touch page style *//* get in touch page style */
+  .gettouch{
+   width: 99%;
+   height: 800px;
+    background-color: #F8F9F9;
+   margin-top: 123px;  
+  }
+  .gettouch h2{
+   text-align: center;
+    font-family: Raleway,Helvetica,Arial,sans-serif;
+    letter-spacing: 2px;
+    color: #333333;
+    position: relative;
+    font-size: 40px;
+    padding-top: 123px;
+  }
+  .gettouch h2::before{
+   content: "Contect me with mail";
+    color: #aaa;
+    font-size: 12px;
+    position: absolute;
+    padding-bottom: 20px;
+    margin-top: 200px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    bottom: 40px;
+    left: 43.5%;
+    font-family: "Open Sans", Helvetica, Arial, sans-serif;
+  }
+  .news1 img:hover,.news2 img:hover{
+   opacity: 0.7;
+   transition: all ease 0.2s;
+  }
+  .getintouch{
+   display:flex;
+   height: 500px;
+   width: 100%;
+   /* background-color: #03c4eb; */
+   gap: 12px;
+   
+  }
+.inputsty{
+   background-color:#e8e4e4;
+   border: none;
+   border-radius: 2px;
+   height: 38px;
+   width: 259px;
+}
+.inputemail{
+   background-color:#e8e4e4;
+   border: none;
+   border-radius: 2px;
+   height: 38px;
+   width: 530px;
+}
+.inputemail:active{
+   border: none;
+}
+.inputsty:hover{
+   background-color: #F2F2F2;
+   transition: all ease 0.5s;
+    
+}
+   
+.message{
+   background-color:#e8e4e4;
+   border: none;
+   border-radius: 2px;
+   height: 200px;
+   width: 530px;
+}
+  .submit{
+   text-align: center;
+    background-color: #03C4EB;
+    height: 38px;
+    width: 530px;
+     border-radius: 2px;
+     align-content: center;
+     font-size: 13px;
+     text-transform: uppercase;
+      color:#FFFFFF;
+      letter-spacing: 2px;
+    font-weight: 600;
+    margin-top: 24px;
+    font-family: "Open Sans", Helvetica, Arial, sans-serif;
+    border: none;
+    cursor: pointer;
+       
+  }
+
+   
+  .contectform{
+   /* background-color: #eb5403; */
+   height: 450px;
+   width: 530px;
+   margin-left:190px;
+   padding-top: 80px;
+   
+  }
+  .forminput{
+   display: flex;
+   gap:12px
+  }
+   .inputname{
+      position: relative;
+      margin-top: 12px;
+   }
+   .inputname::before{
+      content: "Name";
+      position: absolute;
+      left: 0%;
+       
+      color: #777777;
+      bottom: 40px;
+      text-transform: uppercase;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 600;
+    font-family: "Open Sans", Helvetica, Arial, sans-serif;
+
+   }
+   .inputname2{
+      position: relative;
+      margin-top: 12px;
+   }
+    
+   .inputname2::after{
+      content: "Last";
+      position: absolute;
+      left: 0%;
+      color: #777777;
+      top: 40px;
+      text-transform: uppercase;
+      font-size: 11px;
+      letter-spacing: 2px;
+      font-weight: 600;
+      font-family: "Open Sans", Helvetica, Arial, sans-serif;
+
+
+   }
+   
+   .inputname::after{
+      content: "First";
+      position: absolute;
+      left: 0%;
+      color: #777777;
+      top: 40px;
+      text-transform: uppercase;
+      font-size: 11px;
+      letter-spacing: 2px;
+      font-weight: 600;
+      font-family: "Open Sans", Helvetica, Arial, sans-serif;
+
+
+   }
+   label{
+      left: 0%;
+      font-size: 20px;
+      color: #777777;
+      top: 40px;
+      text-transform: uppercase;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 600;
+    font-family: "Open Sans", Helvetica, Arial, sans-serif;
+
+   }
+  .adressinform{
+   height: 450px;
+   width: 530px;
+   margin-left: 50px;
+    
+    
+    
+  }
+  .adressinform h5{
+color: black;
+font-family: Open Sans,Helvetica,Arial,sans-serif;
+font-size: 17px;
+font-weight: 400;
+margin-bottom: 12px;
+  }
+  .adressinform  p{
+   color: #777777;
+   font-size: 14px;
+   font-family: Open Sans,Helvetica,Arial,sans-serif;
+    
+  }
+  .spanadress{
+   color: #777777;
+   font-size: 14px;
+   font-family: Open Sans,Helvetica,Arial,sans-serif;
+   
+  }
+  .alink{
+   color: #03c4eb;
+   text-decoration: none;
+  }
+  .alink:hover{
+   color: #777777;
+   text-decoration: underline;
+  }
+  #adressicon{
+   color: #FFFFFF;
+   background-color: #AAAAAA;
+   height: 28px;
+   width: 28px;
+   text-align: center;
+   align-content: center;
+   border-radius: 50%;
+  }
+  .divfooter{
+   height: 247.5px;
+   width: 99%;
+   background-color: #111111;
+   padding-top: 10px;
+  }
+  .footer{
+   display: flex;
+   justify-content: center;
+   width: 100%;
+   height: 300px;
+   margin-top: 12px;
+  
+
+    
+    
+  }
+  .footercontent1{
+   height: 200px;
+   width: 500px;
+   /* background-color: darkorange; */
+   align-content: center;
+    
+  }
+  .footercontent2{
+   height: 200px;
+   width: 300px;
+   /* background-color: darkorange; */
+   align-content: center;
+   margin-left: 2px;
+  }
+  .footercontent2 a{
+   color: #FFFFFF;
+   font-size: 30px;
+   margin-left: 35px;
+  }
+  .footercontent1 h5{
+   color: #FFFFFF;
+   font-family: "Raleway", Helvetica, Arial, sans-serif;
+   letter-spacing: .8px;
+   font-size: 15px;
+  }
+  .footercontent2 h5{
+   color: #FFFFFF;
+   font-family: "Raleway", Helvetica, Arial, sans-serif;
+   letter-spacing: .8px;
+   font-size: 15px;
+   margin-left: 30px;
+  }
+  .socialicon{
+   margin-left: 10px;
+  }
+  .footercontent2 a:hover{
+   color: #03c4eb;
+   cursor: pointer;
+  }
+  .inputfooter{
+   background-color: #343434;
+   height: 46px;
+   width: 210px;
+   margin-left: 60px;
+   padding-left: 16px;
+   border-radius: 2px;
+   border: none;
+  }
+  .footerbutton{
+   text-align: center;
+   background-color: #03C4EB;
+   height: 45px;
+   width: 123.86px;
+    border-radius: 2px;
+    align-content: center;
+    font-size: 13px;
+    text-transform: uppercase;
+     color:#FFFFFF;
+     letter-spacing: 1px;
+     margin-left: 4px;
+   font-weight: 600;
+   font-family: "Open Sans", Helvetica, Arial, sans-serif;
+   border: none;
+   cursor: pointer;
+  }
+   
+  .divfooter2{
+   height: 93.8px;
+   width: 99%;
+   background-color:#222222;
+   padding-top: 1px;
+  }
+  .divfooter2 p{
+   
+   color: #bbbbbb;
+   font-size: 14px;
+   font-family: Open Sans,Helvetica,Arial,sans-serif;
+    text-align: center;
+    margin-top: 30px;
+    
+  }
+  /* responsive navbar content style */
+  @media screen and (max-width: 600px) {
+    .topnav a:not(:first-child), .dropdown .dropbtn {
+      display: none;
+    }
+    .navcontent0{
+      margin-left: 0;
+    }
+    .logo{
+    margin-left: 10%;
+     margin-top:12px;
+  }
+    .topnav a.icon {
+      float: right;
+      display: block;
+      margin-top: 12px;
+    }
+  }
+  
+  @media screen and (max-width: 600px) {
+    .topnav.responsive {position: relative;}
+    .topnav.responsive .icon {
+      position: absolute;
+      right: 0;
+      top: 0;
+    }
+    .topnav.responsive a {
+      float: none;
+      display: block;
+      text-align: left;
+    }
+    .topnav.responsive .dropdown {float: none;}
+    .topnav.responsive .dropdown-content {position: relative;}
+    .topnav.responsive .dropdown .dropbtn {
+      display: block;
+      width: 100%;
+      text-align: left;
+    }
+  }
+
+  /* website and body responsive *//* website and body responsive *//* website and body responsive */
+    
+  @media only screen and (max-width: 600px) {
+    .nav2image{
+      width: 110%;
+    }
+    .nav2image h4{
+       left: 20%;
+    }
+    
+    .future{
+      width: 213%;
+
+    }
+    .div1{
+      margin-left: 250px;
+    }
+    .future h2{
+      margin-left: 50px;
+    }
+    .future h2::before{
+      left: 40%;
+    }
+    
+   .paraabout{
+      margin-left: 40px;
+      width: 100%;
+   }
+   .main h3{
+      margin-left: 50px;
+      width: 100%;
+   }
+   .main h3::before{
+      content: "WE ARE A CREATIVE DESIGNER";
+      color: #aaa;
+      font-size: 12px;
+      position: absolute;
+      padding-bottom: 20px;
+      margin-top: 200px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      bottom: 30px;
+      left: 30%;
+  
+  }
+  .row::before{
+   left: 25%;
+  } 
+    .galaryimage{
+      display: inline;
+       
+    }
+     
+    .zoom{
+      margin-left: 200px;
+    }
+    .galaryimage2{
+      display: inline;
+    }
+  .divmycontent{
+   display: inline;
+  }
+  .future
+  {
+   height: 1200px;
+  }
+  .page2{
+   display: inline;
+   margin-left: 0%;
+    
+  }
+  .logo{
+   margin-left: 50px;
+  }
+  .image17{
+   margin-left: 100px;
+   margin-top: 50px;
+   height:311px;
+    width: 490px;
+}
+   
+  .teamimage{
+   display: inline;
+   padding-top: 100px;
+    
+  }
+  .team1{
+   margin-bottom: 123px;
+   margin-left: 200px;
+   
+  }
+  .team2{
+   margin-bottom: 123px;
+   margin-left: 200px;
+  }
+  .team3{
+   margin-bottom: 123px;
+   margin-left: 200px;
+  }
+  .team4{
+   margin-bottom: 123px;
+   margin-left: 200px;
+  }
+  .row{
+   height: 1000px;
+  }
+  .news1{
+   border-top: 2px solid #F3F3F3;
+   height:200px;
+   width: 1000px;
+   left: 0px;
+   position: relative;
+   display:flex;}
+   .news2{
+      border-top: 2px solid #F3F3F3;
+      height:200px;
+      width: 1000px;
+      left: 0px;
+      position: relative;
+      display:flex;}
+
+  .ourteam{
+   width: 99%;
+   height: 1400px;
+    background-color: #F8F9F9;
+   margin-top: 123px;  
+}
+  .content1{
+   margin-left: 110px;
+  }
+   
+  .getintouch{
+   display:inline-block;
+   height: 500px;
+   width: 100%;
+   /* background-color: #03c4eb; */
+    gap:700px
+  }
+  .gettouch{
+   height: 1200px;
+   width: 120%;
+  }
+  .contectform{
+   margin-left: 123px;
+  }
+  .adressinform{
+   margin-top: 123px;
+   height: 400px;
+   margin-left: 123px;
+  }
+   
+  .main{
+   height: 910px;
+  }
+  .image{
+   margin-top: 0px;
+    height:311px;
+     width: 500px;
+     margin-left: 10px;
+  }
+   
+  .servicecontener{
+   display: inline;
+  }
+  .container{
+   width: 700px;
+   height: 4000px;
+  }
+  .service22{
+   left: 35%;
+  }
+  .service22::before{
+   left: 60px;
+  }
+  .service33 p{
+   left: 35%;
+  }
+  .divfooter{
+   width: 115%;
+  }
+  .divfooter2{
+   width: 115%;
+  }
+
+  /* responsive navbar website *//* responsive navbar website *//* responsive navbar website */
+  .topnav.responsive {position: relative;}
+   .topnav.responsive .icon {
+     position: absolute;
+     right: 0;
+     top: 0;
+   }
+   .topnav{
+    width: 100%;
+   }
+   .topnav.responsive a {
+     float: none;
+     display: block;
+     text-align: left;
+   }
+   .topnav.responsive .dropdown {float: none;}
+   .topnav.responsive .dropdown-content {position: relative;}
+   .topnav.responsive .dropdown .dropbtn {
+     display: block;
+     width: 100%;
+     text-align: left;
+   }
+   .topnav a:not(:first-child), .dropdown .dropbtn {
+    display: none;
+  }
+  .topnav a.icon {
+    float: right;
+    display: block;
+  }
+  }
+  /* @media screen and (max-width: 600px) {
+   .topnav.responsive {position: relative;}
+   .topnav.responsive .icon {
+     position: absolute;
+     right: 0;
+     top: 0;
+   }
+   .topnav.responsive a {
+     float: none;
+     display: block;
+     text-align: left;
+   }
+   .topnav.responsive .dropdown {float: none;}
+   .topnav.responsive .dropdown-content {position: relative;}
+   .topnav.responsive .dropdown .dropbtn {
+     display: block;
+     width: 100%;
+     text-align: left;
+   }
+ } */
+ /* @media screen and (max-width: 600px) {
+   .topnav a:not(:first-child), .dropdown .dropbtn {
+     display: none;
+   }
+   .topnav a.icon {
+     float: right;
+     display: block;
+   }
+ } */
+
+
+ 
+ 
+ 
+
+
+
+
+  
